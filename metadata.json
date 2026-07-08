@@ -1,0 +1,5 @@
+{
+  "name": "Purview Taxonomy Wizard",
+  "description": "Guides engineers through creating a Microsoft Purview labeling taxonomy, generating implementation plans and automation scripts.",
+  "requestFramePermissions": []
+}

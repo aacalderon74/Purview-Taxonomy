@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .markdown-body h1 {
+    @apply text-2xl font-bold mt-6 mb-4;
+  }
+  .markdown-body h2 {
+    @apply text-xl font-bold mt-5 mb-3;
+  }
+  .markdown-body h3 {
+    @apply text-lg font-bold mt-4 mb-2;
+  }
+  .markdown-body p {
+    @apply mb-4;
+  }
+  .markdown-body ul {
+    @apply list-disc pl-5 mb-4;
+  }
+  .markdown-body ol {
+    @apply list-decimal pl-5 mb-4;
+  }
+  .markdown-body li {
+    @apply mb-1;
+  }
+  .markdown-body code {
+    @apply bg-gray-100 px-1 py-0.5 rounded text-sm text-red-600 font-mono;
+  }
+  .markdown-body pre {
+    @apply bg-gray-800 text-white p-4 rounded-lg overflow-x-auto mb-4;
+  }
+  .markdown-body pre code {
+    @apply bg-transparent text-white p-0 text-sm;
+  }
+  .markdown-body blockquote {
+    @apply border-l-4 border-gray-300 pl-4 italic text-gray-600 mb-4;
+  }
+}
